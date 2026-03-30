@@ -1,0 +1,39 @@
+.DS_Store
+/.build
+/Packages
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+# Build and cache artifacts
+/.build2/
+/.clang-module-cache/
+/.swiftc-cache/
+/build/
+/build-release/
+/build3/
+/dist/
+/.pycache/
+__pycache__/
+*.pyc
+
+# Accidental temporary folders from shell args
+/-framework/
+/-o/
+/-sdk/
+/-target/
+/AppKit/
+/PDFKit/
+/SwiftUI/
+/UniformTypeIdentifiers/
+/arm64-apple-macos13.0/
+/swiftc/
+/xcrun/
+/CLANG_MODULE_CACHE_PATH=/
+/SWIFT_MODULECACHE_PATH=/
+/SDKROOT=/
+
+# Temporary icon export workspace
+/packaging/AppIcon_sips.iconset/
